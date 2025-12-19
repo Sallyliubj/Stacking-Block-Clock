@@ -2,6 +2,8 @@
 
 A creative visual clock built with p5.js that displays time through falling and stacking colored blocks.
 
+![alt text](demo.png?raw=true)
+
 ## Features
 
 - **Hour Blocks** (left column): 24 blocks fill the screen, grouped in 6-hour color cycles
